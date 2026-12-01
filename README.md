@@ -53,7 +53,7 @@ My expertise includes modern frontend technologies, API integration, database co
 </p>
 
 
-### Backend & API Integration
+### API & Application Integration
 
 <p>
   <img src="https://skillicons.dev/icons?i=nextjs,supabase" />
