@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Sweta Patil</h1>
 
 <h3 align="center">
-Senior Frontend Developer | React.js | Next.js | TypeScript | UI Engineering
+Senior Frontend Developer | Frontend Engineer | React.js | Next.js | UI Engineering | Generative AI & OpenAI Integration
 </h3>
 
 <p align="center">
