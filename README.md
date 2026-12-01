@@ -34,8 +34,9 @@ My expertise includes modern frontend technologies, API integration, database co
 - 🔗 REST API integration and backend connectivity.
 - 💳 Payment Gateway Integration – Razorpay.
 - 🗄️ Database integration and data management.
-- 🤖 Generative AI and Prompt Engineering.
-- 🚀 Exploring modern web technologies and AI-powered applications.
+- 🤖 Experience with Generative AI, Prompt Engineering and OpenAI API integration.
+- 🧠 Exploring AI-powered applications and agentic AI workflows.
+- 🚀 Passionate about building intuitive, accessible and high-performance web applications.
 
 ---
 
