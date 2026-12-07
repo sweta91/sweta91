@@ -117,30 +117,78 @@ My expertise includes modern frontend technologies, API integration, database co
 
 ---
 
+
 ## 🚀 Featured Projects
 
-### 1. MediBook – Healthcare Appointment Platform
+### 1. NEXORA 2027 – Technology Conference Website
 
-A healthcare appointment booking platform featuring patient, doctor, and admin workflows.
+A modern, responsive technology conference website featuring event branding, speaker profiles, schedules, venue information and a demo registration experience.
 
 **Technologies:** Next.js, React.js, TypeScript, SCSS
 
-- Doctor listing, search and filtering.
-- Doctor profile and appointment booking.
+- Modern conference landing page and event branding.
+- Speaker profiles and event agenda.
+- Venue and event information sections.
+- Responsive layouts and interactive UI elements.
+
+🔗 [Live Demo](https://nexora-ai-2027.vercel.app/)
+
+### 2. CarePilot AI – AI-Powered Healthcare Assistant
+
+An AI-powered healthcare application designed to bring health information, document management and appointment workflows into one workspace.
+
+**Technologies:** Next.js, React.js, TypeScript, OpenAI API, SCSS
+
+- AI-powered healthcare assistant.
+- Health document management.
+- Appointment management interface.
+- Health timeline and overview dashboard.
+- AI-powered conversational workflows.
+🔗 [Live Demo](https://carepilot-ai-ten.vercel.app/)
+
+### 3. MediBook – Healthcare Appointment Platform
+
+A healthcare appointment booking platform featuring patient, doctor and admin workflows.
+
+**Technologies:** Next.js, React.js, TypeScript, SCSS, Supabase
+
+- Doctor listing, search, filtering and sorting.
+- Doctor profiles and appointment booking.
 - Patient information management.
-- Responsive dashboard interfaces.
+- Supabase database integration.
+- Responsive healthcare application interfaces.
 
 🔗 [Live Demo](https://medibook-healthcare-platform.vercel.app/)
 
-### 2. Personal Portfolio
+### 4. Pulse SaaS – Admin & Analytics Dashboard
 
-A portfolio showcasing my frontend development experience, technical skills and work.
+A modern SaaS dashboard presenting business performance, revenue and transaction insights through an intuitive interface.
 
-**Technologies:** HTML, CSS, JavaScript, UI/UX
+**Technologies:** Next.js, React.js, TypeScript, SCSS
 
-🔗 [View Portfolio](https://sweta91.github.io/sweta.ui/)
+- Interactive analytics dashboard.
+- Revenue and transaction metrics.
+- Business performance visualizations.
+- Reusable dashboard components.
+- Responsive admin interface.
+
+🔗 [Live Demo](https://pulse-dashboard-saas.vercel.app/)
+
+### 5. Personal Portfolio – Frontend Developer Portfolio
+
+A modern, dark-themed portfolio showcasing my frontend development experience, technical skills and projects.
+
+**Technologies:** Next.js, React.js, TypeScript, SCSS
+
+- Responsive and modern UI design.
+- Reusable React components.
+- Interactive theme-switching experience.
+- Project showcase and professional profile.
+
+🔗 [Live Portfolio](https://sweta91.github.io/sweta.ui/)
 
 ---
+
 
 ## 🎓 Certifications
 
