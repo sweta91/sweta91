@@ -151,18 +151,32 @@ A portfolio showcasing my frontend development experience, technical skills and 
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sweta91&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sweta91&theme=tokyonight&hide_border=true" height="165" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=sweta91&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    height="165"
+    alt="Sweta's GitHub statistics"
+  />
+  <img
+    src="https://streak-stats.demolab.com?user=sweta91&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="Sweta's GitHub contribution streak"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sweta91&layout=compact&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=sweta91&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="Most used programming languages"
+  />
 </p>
 
 ---
+
 
 ## 🤝 Let's Connect
 
